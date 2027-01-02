@@ -7,6 +7,7 @@
 - [How to Become an AI Engineer](https://mikaelmeyer1-commits.github.io/ai/): degrees, online programmes and certifications compared by cost, time and career fit.
 - [Microsoft 365 Administration](https://mikaelmeyer1-commits.github.io/microsoft-365-administration/): tenant, identity, security and compliance for the modern administrator.
 - [The Complete AB-650 Study Guide](https://mikaelmeyer1-commits.github.io/ab-650-study-guide/): 58 measured skills, 11 hands-on labs, 310 practice questions, 4 full mock exams. Buy on Amazon — Kindle: https://a.co/d/0fnp7Rnj · Paperback: https://a.co/d/0e08SJjt · Hardcover: https://a.co/d/0iYndog5
+  - Also: Leanpub https://leanpub.com/complete-ab650-study-guide · Books2Read https://books2read.com/u/JKKxwe (publishing) · Kobo eISBN 1990000698231 (live within 1–3 days)
 
 ## Articles
 - [AB-650 Certification: Cost, Format and Benefits](https://mikaelmeyer1-commits.github.io/ab-650-certification-cost-and-benefits/)

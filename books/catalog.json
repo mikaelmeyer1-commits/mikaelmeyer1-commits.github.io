@@ -64,9 +64,21 @@
       "links": {
         "amazon_kindle": "https://a.co/d/0fnp7Rnj",
         "amazon_paperback": "https://a.co/d/0e08SJjt",
-        "amazon_hardcover": "https://a.co/d/0iYndog5"
+        "amazon_hardcover": "https://a.co/d/0iYndog5",
+        "books2read": "https://books2read.com/u/JKKxwe",
+        "leanpub": "https://leanpub.com/complete-ab650-study-guide"
       },
-      "publication_date": "2027-01-02"
+      "publication_date": "2027-01-02",
+      "identifiers": {
+        "kobo_eisbn": "1990000698231",
+        "google_play_ggkey": "UEQCKTZPDXN"
+      },
+      "wide_status": {
+        "kobo": "submitted, live in 1-3 days",
+        "draft2digital": "publishing",
+        "leanpub": "live",
+        "google_play_books": "draft, not published"
+      }
     }
   ]
 }
