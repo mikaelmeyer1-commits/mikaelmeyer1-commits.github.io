@@ -2,7 +2,7 @@
   "catalog": "Field-Tested IT Guides",
   "author": "Mikaël Meyer, BBA, MSc.",
   "website": "https://mikaelmeyer1-commits.github.io/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "books": [
     {
       "title": "How to Become an AI Engineer",
@@ -11,8 +11,14 @@
       "publication_date": "2026-12-12",
       "language": "en",
       "page": "https://mikaelmeyer1-commits.github.io/ai/",
-      "topics": ["AI engineering careers", "education pathways", "professional certifications"],
-      "identifiers": {"amazon_asin": "B0HVR2NK93"},
+      "topics": [
+        "AI engineering careers",
+        "education pathways",
+        "professional certifications"
+      ],
+      "identifiers": {
+        "amazon_asin": "B0HVR2NK93"
+      },
       "links": {
         "amazon_ca": "https://www.amazon.ca/dp/B0HVR2NK93",
         "amazon_us": "https://www.amazon.com/dp/B0HVR2NK93",
@@ -28,7 +34,13 @@
       "language": "en",
       "page": "https://mikaelmeyer1-commits.github.io/microsoft-365-administration/",
       "companion": "https://mikaelmeyer1-commits.github.io/m365/",
-      "topics": ["Microsoft 365 administration", "Entra ID", "Defender for Office 365", "Microsoft Purview", "Copilot governance"],
+      "topics": [
+        "Microsoft 365 administration",
+        "Entra ID",
+        "Defender for Office 365",
+        "Microsoft Purview",
+        "Copilot governance"
+      ],
       "links": {
         "amazon": "https://a.co/d/03ukaUcT",
         "books2read": "https://books2read.com/u/JKxQkP",
@@ -38,12 +50,21 @@
     {
       "title": "The Complete AB-650 Study Guide",
       "subtitle": "Administering Microsoft 365 and AI Services: 58 Measured Skills, 11 Hands-On Labs, 310 Practice Questions, and 4 Full Mock Exams",
-      "status": "submitted_pending_approval",
+      "status": "published",
       "language": "en",
       "page": "https://mikaelmeyer1-commits.github.io/ab-650-study-guide/",
       "companion": "https://mikaelmeyer1-commits.github.io/ab650/",
-      "topics": ["AB-650 certification", "Microsoft 365", "AI services administration", "Copilot governance", "agent security"],
-      "links": {}
+      "topics": [
+        "AB-650 certification",
+        "Microsoft 365",
+        "AI services administration",
+        "Copilot governance",
+        "agent security"
+      ],
+      "links": {
+        "amazon": "https://a.co/d/0fnp7Rnj"
+      },
+      "publication_date": "2027-01-02"
     }
   ]
 }
