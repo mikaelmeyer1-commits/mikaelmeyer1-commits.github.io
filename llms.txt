@@ -1,0 +1,14 @@
+# Field-Tested IT Guides
+
+> Practical, evidence-based IT guides by Mikaël Meyer, BBA, MSc., each with a free online companion. Independent publications, not affiliated with or endorsed by Microsoft.
+
+## Books
+- [Collection](https://mikaelmeyer1-commits.github.io/): all Field-Tested IT Guides books and articles.
+- [How to Become an AI Engineer](https://mikaelmeyer1-commits.github.io/ai/): degrees, online programmes and certifications compared by cost, time and career fit.
+- [Microsoft 365 Administration](https://mikaelmeyer1-commits.github.io/microsoft-365-administration/): tenant, identity, security and compliance for the modern administrator.
+- [The Complete AB-650 Study Guide](https://mikaelmeyer1-commits.github.io/ab-650-study-guide/): 58 measured skills, 11 hands-on labs, 310 practice questions, 4 full mock exams.
+
+## Articles
+- [AB-650 Certification: Cost, Format and Benefits](https://mikaelmeyer1-commits.github.io/ab-650-certification-cost-and-benefits/)
+- [Microsoft 365 Administrator Salary and Job Outlook](https://mikaelmeyer1-commits.github.io/microsoft-365-administrator-salary-and-job-outlook/)
+- [Why AI Governance Is Now an Administrator Skill](https://mikaelmeyer1-commits.github.io/why-ai-governance-is-now-an-administrator-skill/)
