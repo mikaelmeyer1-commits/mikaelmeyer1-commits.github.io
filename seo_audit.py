@@ -29,10 +29,13 @@ for path in pages:
         if "width=" not in img or "height=" not in img: errors.append(f"{rel}: img without dimensions")
     for href in re.findall(r'href="(/[^"#]*)"', s):
         target = os.path.join(root, href.strip("/"), "index.html") if href != "/" else os.path.join(root, "index.html")
-        if href.endswith((".xml", ".txt")): target = os.path.join(root, href.strip("/"))
+        if href.endswith((".xml", ".txt", ".svg", ".png", ".ico")): target = os.path.join(root, href.strip("/"))
         if not os.path.exists(target): errors.append(f"{rel}: broken internal link {href}")
 for name in ("sitemap.xml", "robots.txt", "llms.txt"):
     if not os.path.exists(os.path.join(root, name)): errors.append(f"missing {name}")
+sm=open(os.path.join(root,"sitemap.xml"),encoding="utf-8").read()
+for r in ("/m365/","/ab650/"):
+    if f"github.io{r}<" in sm: errors.append(f"sitemap: redirect entries {r} present")
 print(f"{len(pages)} pages, {len(titles)} unique titles, {len(descs)} unique descriptions")
 print("\n".join(errors) if errors else "SEO audit: PASS, zero error")
 sys.exit(1 if errors else 0)
